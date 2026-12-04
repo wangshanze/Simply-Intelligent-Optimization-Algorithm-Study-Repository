@@ -1,6 +1,6 @@
 # 🧠 Intelligent Optimization Algorithm Study
 
-A beginner-friendly repository for learning intelligent optimization algorithms, featuring 7 algorithms benchmarked on 10 test functions.
+A beginner-friendly repository for learning intelligent optimization algorithms, featuring 9 algorithms benchmarked on 10 test functions.
 
 ## 📁 Directory Structure
 
@@ -12,7 +12,9 @@ A beginner-friendly repository for learning intelligent optimization algorithms,
 │   ├── de.py               #   Differential Evolution
 │   ├── gwo.py              #   Grey Wolf Optimizer
 │   ├── woa.py              #   Whale Optimization Algorithm
-│   └── sca.py              #   Sine Cosine Algorithm
+│   ├── sca.py              #   Sine Cosine Algorithm
+│   ├── abc.py              #   Artificial Bee Colony
+│   └── hho.py              #   Harris Hawks Optimization
 ├── cec2017/                # Benchmark functions (10)
 │   ├── __init__.py
 │   └── functions.py        #   Sphere, BentCigar, Zakharov,
@@ -36,7 +38,7 @@ python main.py
 ```
 
 After running, `results/` will contain:
-- `comparison_*.png` — per-function comparison of all 7 algorithms (mean ± std)
+- `comparison_*.png` — per-function comparison of all 9 algorithms (mean ± std)
 - `summary_all.png` — full grid summary across all functions
 - `summary.csv` — final best-fitness mean & std for each combination
 
@@ -62,6 +64,8 @@ N_SEEDS = 5       # Random seeds (for error bands)
 | Grey Wolf Optimizer | GWO | Swarm Intelligence | Alpha-beta-delta leadership hierarchy & encircling hunting |
 | Whale Optimization Algorithm | WOA | Swarm Intelligence | Humpback whale bubble-net attacking & shrinking encircling |
 | Sine Cosine Algorithm | SCA | Math-inspired | Trigonometric sine/cosine oscillation toward best solution |
+| Artificial Bee Colony | ABC | Swarm Intelligence | Employed, onlooker, and scout bee foraging with abandonment limit |
+| Harris Hawks Optimization | HHO | Swarm Intelligence | Cooperative chasing and surprise pounce with Levy-flight dives |
 
 ## 📈 Benchmark Functions
 
