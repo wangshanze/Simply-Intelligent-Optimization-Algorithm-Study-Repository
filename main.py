@@ -13,6 +13,8 @@ from algorithm.ga import GA
 from algorithm.ssa import SSA
 from algorithm.de import DE
 from algorithm.gwo import GWO
+from algorithm.woa import WOA
+from algorithm.sca import SCA
 from plot import plot_comparison, plot_all_functions
 
 RESULTS_DIR = "results"
@@ -49,6 +51,8 @@ def main():
         (SSA, "SSA"),
         (DE,  "DE"),
         (GWO, "GWO"),
+        (WOA, "WOA"),
+        (SCA, "SCA"),
     ]
 
     all_results = {}
