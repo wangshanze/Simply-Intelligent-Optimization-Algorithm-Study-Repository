@@ -1,6 +1,6 @@
 # 🧠 Intelligent Optimization Algorithm Study
 
-A beginner-friendly repository for learning intelligent optimization algorithms, featuring 3 algorithms benchmarked on 10 test functions.
+A beginner-friendly repository for learning intelligent optimization algorithms, featuring 5 algorithms benchmarked on 10 test functions.
 
 ## 📁 Directory Structure
 
@@ -8,7 +8,9 @@ A beginner-friendly repository for learning intelligent optimization algorithms,
 ├── algorithm/              # Algorithm implementations
 │   ├── pso.py              #   Particle Swarm Optimization
 │   ├── ga.py               #   Genetic Algorithm
-│   └── ssa.py              #   Sparrow Search Algorithm
+│   ├── ssa.py              #   Sparrow Search Algorithm
+│   ├── de.py               #   Differential Evolution
+│   └── gwo.py              #   Grey Wolf Optimizer
 ├── cec2017/                # Benchmark functions (10)
 │   ├── __init__.py
 │   └── functions.py        #   Sphere, BentCigar, Zakharov,
@@ -32,7 +34,7 @@ python main.py
 ```
 
 After running, `results/` will contain:
-- `comparison_*.png` — per-function comparison of all 3 algorithms (mean ± std)
+- `comparison_*.png` — per-function comparison of all 5 algorithms (mean ± std)
 - `summary_all.png` — full grid summary across all functions
 - `summary.csv` — final best-fitness mean & std for each combination
 
@@ -54,6 +56,8 @@ N_SEEDS = 5       # Random seeds (for error bands)
 | Particle Swarm Optimization | PSO | Swarm Intelligence | Particles adjust velocity via personal & global best |
 | Genetic Algorithm | GA | Evolutionary | Selection, crossover, mutation + elitism |
 | Sparrow Search Algorithm | SSA | Swarm Intelligence | Producer-scrounger-vigilante cooperative foraging |
+| Differential Evolution | DE | Evolutionary | Vector-difference mutation, binomial crossover & greedy selection |
+| Grey Wolf Optimizer | GWO | Swarm Intelligence | Alpha-beta-delta leadership hierarchy & encircling hunting |
 
 ## 📈 Benchmark Functions
 

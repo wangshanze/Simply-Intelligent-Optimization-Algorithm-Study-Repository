@@ -11,6 +11,8 @@ from cec2017.functions import get_all_functions
 from algorithm.pso import PSO
 from algorithm.ga import GA
 from algorithm.ssa import SSA
+from algorithm.de import DE
+from algorithm.gwo import GWO
 from plot import plot_comparison, plot_all_functions
 
 RESULTS_DIR = "results"
@@ -45,6 +47,8 @@ def main():
         (PSO, "PSO"),
         (GA,  "GA"),
         (SSA, "SSA"),
+        (DE,  "DE"),
+        (GWO, "GWO"),
     ]
 
     all_results = {}
