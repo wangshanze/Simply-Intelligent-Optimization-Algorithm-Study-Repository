@@ -33,7 +33,7 @@ def plot_comparison(results, func_name):
     """
     plt.figure(figsize=(8, 5))
     iters = np.arange(results[list(results.keys())[0]].shape[1])
-    colors = ["#2196F3", "#FF5722", "#4CAF50", "#9C27B0", "#FF9800"]
+    colors = ["#2196F3", "#FF5722", "#4CAF50", "#9C27B0", "#FF9800", "#00BCD4"]
 
     for idx, (algo_name, data) in enumerate(results.items()):
         mean = np.mean(data, axis=0)

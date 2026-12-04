@@ -1,6 +1,6 @@
 # 🧠 Intelligent Optimization Algorithm Study
 
-A beginner-friendly repository for learning intelligent optimization algorithms, featuring 5 algorithms benchmarked on 10 test functions.
+A beginner-friendly repository for learning intelligent optimization algorithms, featuring 6 algorithms benchmarked on 10 test functions.
 
 ## 📁 Directory Structure
 
@@ -10,7 +10,8 @@ A beginner-friendly repository for learning intelligent optimization algorithms,
 │   ├── ga.py               #   Genetic Algorithm
 │   ├── ssa.py              #   Sparrow Search Algorithm
 │   ├── de.py               #   Differential Evolution
-│   └── gwo.py              #   Grey Wolf Optimizer
+│   ├── gwo.py              #   Grey Wolf Optimizer
+│   └── woa.py              #   Whale Optimization Algorithm
 ├── cec2017/                # Benchmark functions (10)
 │   ├── __init__.py
 │   └── functions.py        #   Sphere, BentCigar, Zakharov,
@@ -34,7 +35,7 @@ python main.py
 ```
 
 After running, `results/` will contain:
-- `comparison_*.png` — per-function comparison of all 5 algorithms (mean ± std)
+- `comparison_*.png` — per-function comparison of all 6 algorithms (mean ± std)
 - `summary_all.png` — full grid summary across all functions
 - `summary.csv` — final best-fitness mean & std for each combination
 
@@ -58,6 +59,7 @@ N_SEEDS = 5       # Random seeds (for error bands)
 | Sparrow Search Algorithm | SSA | Swarm Intelligence | Producer-scrounger-vigilante cooperative foraging |
 | Differential Evolution | DE | Evolutionary | Vector-difference mutation, binomial crossover & greedy selection |
 | Grey Wolf Optimizer | GWO | Swarm Intelligence | Alpha-beta-delta leadership hierarchy & encircling hunting |
+| Whale Optimization Algorithm | WOA | Swarm Intelligence | Encircling prey, spiral bubble-net attacking & random search |
 
 ## 📈 Benchmark Functions
 
