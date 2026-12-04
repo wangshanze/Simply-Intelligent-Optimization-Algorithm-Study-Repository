@@ -15,6 +15,8 @@ from algorithm.de import DE
 from algorithm.gwo import GWO
 from algorithm.woa import WOA
 from algorithm.sca import SCA
+from algorithm.abc import ABC
+from algorithm.hho import HHO
 from plot import plot_comparison, plot_all_functions
 
 RESULTS_DIR = "results"
@@ -53,6 +55,8 @@ def main():
         (GWO, "GWO"),
         (WOA, "WOA"),
         (SCA, "SCA"),
+        (ABC, "ABC"),
+        (HHO, "HHO"),
     ]
 
     all_results = {}
